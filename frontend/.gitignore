@@ -1,0 +1,32 @@
+# dependencies
+/node_modules
+
+# production
+/.next
+/out
+
+# testing
+/coverage
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# editor-specific
+.vscode/
+.idea/
+*.swp
+
+# tailwind generated file (if any)
+*.css.map
